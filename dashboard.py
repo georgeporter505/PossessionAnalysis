@@ -167,6 +167,7 @@ with tab_pressing:
         " This graph shows a slightly varied but almost linear relation between possession and PPDA. The top teams in the league sit solidly in the top-right quadrant, while bottom teams sit in the bottom-left."
         " At the top of the table, possession is clearly still winning football - Arsenal, City and Liverpool sit in the high-possession/low-PPDA corner and lead the league. The decline in possession's win rate doesn't appear to come from the top, but the middle of the possession distribution. Looking there, we see a definite relationship between lower PPDA and higher points totals."
         " Teams with low possession and low PPDA (Leeds, Brentford, Bournemouth, Newcastle) have more points than their high PPDA counterparts (Chelsea, Aston Villa, Ipswich, Crystal Palace)"
+        "\n\n One defining feature here is the final third possession won. In the top left cluster Leeds, Brentford and Bournemouth sit with roughly the same possession and PPDA as Sunderland, Nottingham Forest, and at a stretch Newcastle, however judging by the size of each point, the first 3 have considerably more of that high press in the final third, and have more points to show for it. The team with the most final third turnovers (Brighton) also have the lowest PPDA and the second most points. A low PPDA is not enough on its own, it is positionally dependant. If we had the data available to track event-level passes and turnovers, we could analyse this further."
     )
     fig3 = scatter_with_midlines(
         "possession_pct","ppda_true",
